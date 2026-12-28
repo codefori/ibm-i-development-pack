@@ -2,21 +2,21 @@
     "name": "ibm-i-development-pack",
     "displayName": "IBM i Development Pack",
     "description": "Base extensions used for IBM i development in VS Code.",
-    "version": "0.3.6",
+    "version": "0.4.0",
     "license": "MIT",
     "engines": {
-        "vscode": "^1.59.0"
+        "vscode": "^1.101.0"
     },
     "author": {
-        "name": "Halcyon Tech Ltd",
-        "url": "https://github.com/halcyon-tech"
+        "name": "Code4i",
+        "url": "https://github.com/codefori"
     },
-    "homepage": "https://github.com/halcyon-tech/ibm-i-development-pack/blob/master/readme.md",
+    "homepage": "https://github.com/codefori/ibm-i-development-pack/blob/master/readme.md",
     "repository": {
-        "url": "https://github.com/halcyon-tech/ibm-i-development-pack"
+        "url": "https://github.com/codefori/ibm-i-development-pack"
     },
     "bugs": {
-        "url": "https://github.com/halcyon-tech/ibm-i-development-pack/issues"
+        "url": "https://github.com/codefori/ibm-i-development-pack/issues"
     },
     "icon": "icon.png",
     "publisher": "halcyontechltd",
@@ -32,7 +32,9 @@
         "ile",
         "db2",
         "cl",
-        "clle"
+        "clle",
+        "dspf",
+        "prtf"
     ],
     "extensionPack": [
         "barrettotte.ibmi-languages",
@@ -42,7 +44,6 @@
         "usernamehw.errorlens",
         "bitlang.cobol",
         "HalcyonTechLtd.vscode-db2i",
-        "HalcyonTechLtd.vscode-displayfile",
         "halcyontechltd.vscode-ibmi-fs",
         "IBM.vscode-clle",
         "IBM.ibmidebug",
