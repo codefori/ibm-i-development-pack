@@ -49,6 +49,8 @@
         "IBM.vscode-ibmi-projectexplorer",
         "IBM.vscode-ibmi-testing",
         "CozziResearch.rpgiv2free",
-        "CozziResearch.clprompter"
+        "CozziResearch.clprompter",
+        "ChristianLarsen.dspf-edit",
+        "ChristianLarsen.prtf-edit"
     ]
 }

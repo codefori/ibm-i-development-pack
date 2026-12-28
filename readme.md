@@ -18,6 +18,8 @@ This extension pack includes a set of extensions for IBM i development in Visual
 * [IBM i FileSystem](https://marketplace.visualstudio.com/items?itemName=HalcyonTechLtd.vscode-ibmi-fs)
 * [RPGIV2FREE](https://marketplace.visualstudio.com/items?itemName=CozziResearch.rpgiv2free)
 * [CL Prompter](https://marketplace.visualstudio.com/items?itemName=CozziResearch.clprompter)
+* [Display file DDS edit](https://marketplace.visualstudio.com/items?itemName=ChristianLarsen.dspf-edit)
+* [Printer File DDS edit](https://marketplace.visualstudio.com/items?itemName=ChristianLarsen.prtf-edit)
 
 ### Niceties
 
