@@ -11,7 +11,6 @@ This extension pack includes a set of extensions for IBM i development in Visual
 * [CL](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-clle)
 * [Code for IBM i Walkthroughs](https://marketplace.visualstudio.com/items?itemName=HalcyonTechLtd.vscode-ibmi-walkthroughs)
 * [Db2 for IBM i](https://marketplace.visualstudio.com/items?itemName=HalcyonTechLtd.vscode-db2i)
-* [IBM i Renderer](https://marketplace.visualstudio.com/items?itemName=HalcyonTechLtd.vscode-displayfile)
 * [IBM i Debug](https://marketplace.visualstudio.com/items?itemName=IBM.ibmidebug)
 * [IBM i Project Explorer](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-ibmi-projectexplorer)
 * [IBM i Testing](https://marketplace.visualstudio.com/items?itemName=IBM.vscode-ibmi-testing)
