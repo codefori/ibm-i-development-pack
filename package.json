@@ -2,7 +2,7 @@
     "name": "ibm-i-development-pack",
     "displayName": "IBM i Development Pack",
     "description": "Base extensions used for IBM i development in VS Code.",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "license": "MIT",
     "engines": {
         "vscode": "^1.101.0"
