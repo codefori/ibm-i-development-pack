@@ -25,8 +25,31 @@ jobs:
           node-version: 24
           registry-url: 'https://registry.npmjs.org'
 
+      - name: Update version number
+        run: npm version --allow-same-version --no-git-tag-version ${{ github.ref_name }}
+
       - name: Publish to Open VSX
         run: npx ovsx publish --trusted-publishing
 
       - name: Publish to Marketplace
         run: npx @vscode/vsce publish --oidc
+
+      - name: Commit changes and move release tag
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit --allow-empty -a -m "Release ${{ github.ref_name }}"
+          git tag -f ${{ github.ref_name }}
+          git push --tags --force
+
+      - name: Bump version numbers for next cycle
+        run: npm version --no-git-tag-version prerelease --preid dev
+
+      - name: Read new version
+        id: new-version
+        uses: beaconbrigade/package-json-version@v0.3
+
+      - name: Commit version number change
+        run: |
+          git commit -a -m "Starting ${{ steps.new-version.outputs.version }} development"
+          git push
